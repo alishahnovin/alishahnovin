@@ -1,15 +1,18 @@
-+ 🎯 Product Manager for 7+ years
-+ 👨‍💻 Coder for 17+ years
-+ 📣 Leader & Mentor for 13+ years
-+ 👔 Manager & Director for 12+ years
-+ 🧙‍♂️ Agile Transformer for 10+ years
+Principal Product Manager at Microsoft, engineering leader, and lifelong builder. I like turn complex enterprise platforms into products that scale—and I still love to code.
 
-Alishah has been a professional software engineer for more than 17 years, and worked at 2 Fortune 200 companies, and multiple start-ups.
++ 🎯 10+ years in product strategy & management
++ 👨‍💻 22+ years building and shipping software
++ 📣 15+ years leading & mentoring teams
++ 👔 14+ years in engineering management & leadership
++ 🤖 Building AI-powered products, platforms & developer workflows
 
-He was awarded the 2017 Software Engineer/Architect of the Year award with the Greater Nashville Technology Council, and in 2020 was named the Community Leader of the Year for his efforts in the Nashville community.
+I've built everything from enterprise applications to web games. **Broken Picture Telephone**, a social game I created independently, earned a spot in **PCMag's Top 100 Websites of 2009**. I also built [Code / Collision](https://www.codecollision.dev), where developers write strategies that compete head-to-head.
 
-He's coded everything from business applications, to web & mobile apps, and video games. One notable personal project was ranked one of the top 100 sites of 2009 by PCMag.
+### 🏆 Awards
 
-He spent 10 years in the Software Robotics / Automation space and Healthcare industry, and has lead teams of 25+ people, overseeing multiple engineering & analytics teams.
++ 2025 - **2nd place in a Microsoft hackathon**
++ 2020 - **Tech Community Leader of the Year** by Greater Nashville Technology Council
++ 2017 - **Software Engineer of the Year** by Greater Nashville Technology Council
++ 2010 - **PCMag's Top 100 Websites of 2009**
 
-Currently he is a Principal Product Manager at Microsoft.
+[Website](https://www.alishahnovin.com) · [Blog](https://blog.alishahnovin.com) · [LinkedIn](https://www.linkedin.com/in/alishahnovin/)
